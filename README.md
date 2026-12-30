@@ -1,101 +1,81 @@
-# 👋 Hi, I'm Lunga Nhlakanipho Ntshingila
+# Lunga Nhlakanipho Ntshingila
 
-🚀 **Junior Full Stack Developer @ Malcam ICT Solutions | Centurion, South Africa**
-🔍 Building **multi-tenant SaaS platforms** and **government-scale systems** that ship to production
-💡 Currently building: **Malcam Commerce Platform** — a multi-tenant e-commerce SaaS product
-🎓 Studying toward an **Advanced Diploma in Computer Science** at Tshwane University of Technology, alongside full-time work
+**Junior Full-Stack Developer at Malcam ICT Solutions, Centurion, South Africa.**
+Sole developer of the [Osizweni Soccer Tournament (OST) web app](https://ost-lws.netlify.app).
 
----
+**[Portfolio](https://lunga-ntshingila-portfolio.netlify.app)** &nbsp;|&nbsp;
+[LinkedIn](https://www.linkedin.com/in/lunga-ntshingila-9854742a9/) &nbsp;|&nbsp;
+[Lungas Web Lab](https://lunga-ntshingila-portfolio.netlify.app/studio) &nbsp;|&nbsp;
+[Contact](https://lunga-ntshingila-portfolio.netlify.app/contact)
 
-## ⚡ Tech Stack
+I build multi-tenant SaaS platforms and government-scale systems that ship to production. I'm
+studying towards an Advanced Diploma in Computer Science at Tshwane University of Technology
+alongside full-time work, and I'm currently building the Malcam Commerce Platform.
 
-### 💻 Core
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50"/>
-</p>
-<p align="center">
-  <b>TypeScript</b> • <b>Node.js / Express</b> • <b>React</b> • <b>PostgreSQL + Prisma</b>
-</p>
+## Featured projects
 
-### 🧩 Also working with
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET Core" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-</p>
-<p align="center">
-  <b>Java</b> • <b>C# / ASP.NET Core</b> • <b>Python</b>
-</p>
+### Osizweni Soccer Tournament (OST): website and match-day system
 
-### 🌐 Frontend
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="50" height="50"/>
-</p>
-<p align="center">
-  <b>React</b> • <b>Vite</b> • <b>Material UI</b> • <b>HTML5</b> • <b>CSS3</b>
-</p>
+[![The OST knockout draw for 32 teams, as exported by the app](assets/osizweni-soccer-tournament.png)](https://lunga-ntshingila-portfolio.netlify.app/project/ost)
 
-### 🛢 Databases
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="50" height="50"/>
-</p>
-<p align="center">
-  <b>PostgreSQL</b> • <b>SQL Server</b> • <b>MySQL</b>
-</p>
+**I designed and built it as the sole developer.** It serves a 32-team knockout tournament in
+Newcastle, KwaZulu-Natal: supporters follow live scores and the bracket on their phones, team
+managers register squads and pick team sheets, and organisers run each match from the touchline.
 
-### ☁ Cloud & Tools
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" alt="Swagger" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="50" height="50"/>
-</p>
-<p align="center">
-  <b>AWS</b> • <b>Git</b> • <b>Postman</b> • <b>Swagger</b> • <b>VS Code</b>
-</p>
+- **Built with:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL), Netlify
+- **Highlights:** scores derived from recorded match events, an age rule enforced in the form, on
+  the server and in the database, and player privacy built around POPIA
+- **Links:** [live site](https://ost-lws.netlify.app) and
+  [case study](https://lunga-ntshingila-portfolio.netlify.app/project/ost) (the repository is private)
 
----
+### DOJCD Connect
 
-## 📌 Featured Projects
+A three-application government device procurement platform built for the Department of Justice
+during my internship at Malcam ICT Solutions, under the MICT SETA programme. I drove the majority
+of commits across all three repositories, from first commit through to production deployment.
 
-### 🏛 DOJCD Connect — *Flagship Project*
-A three-application government device procurement platform built for the Department of Justice during my internship at Malcam ICT Solutions, under the MICT SETA programme. Drove the majority of commits across all three repos from first commit through to production deployment.
-✅ **Tech:** Node.js, Express, React, React Native, PostgreSQL
-✅ **Features:** Role-based access control, SLA monitoring, multi-stage approval workflows, full audit trails
+- **Built with:** Node.js, Express, React, React Native, PostgreSQL
+- **Highlights:** role-based access control, SLA monitoring, multi-stage approval workflows and a
+  full audit trail
 
-### 🛒 Malcam Commerce Platform *(in progress)*
-A multi-tenant SaaS e-commerce platform letting any business onboard with its own isolated storefront, product catalog, staff, and customers. Built as a monorepo with two React/Vite SPAs (storefront + admin dashboard) on a TypeScript/Express API.
-✅ **Tech:** TypeScript, Node.js, Express, React, Prisma, PostgreSQL
-✅ **Features:** Row-level multi-tenancy, subdomain-based tenant resolution, custom JWT auth, atomic stock deduction, platform admin analytics suite
+### Malcam Commerce Platform (in progress)
 
-### 🌾 Farmora — *MICT SETA National Skills Challenge Hackathon Winner*
-AgriTech solution built with a 7-member cross-institutional team, earning national recognition at the MICT SETA National Skills Challenge Hackathon.
+A multi-tenant SaaS e-commerce platform that lets a business onboard with its own storefront,
+product catalogue, staff and customers. It is a monorepo with two React and Vite apps (storefront
+and admin dashboard) on a TypeScript and Express API.
 
-### 🛠 Technical Support Logging System (Techtrackers)
-A full-stack technical support ticketing and SLA tracking system, built during my internship at ICEP.
-✅ **Tech:** React, ASP.NET Core, SQL Server
-✅ **Features:** Automated SLA assignment, role-based access, real-time issue tracking
+- **Built with:** TypeScript, Node.js, Express, React, Prisma, PostgreSQL
+- **Highlights:** row-level multi-tenancy, subdomain-based tenant resolution, custom JWT
+  authentication, atomic stock deduction and platform analytics
 
----
+### Farmora: winner, MICT SETA National Skills Challenge Hackathon
 
-## 🏆 Achievements
-- 🥇 **MICT SETA National Skills Challenge Hackathon** — Winner (Farmora, AgriTech)
-- 🎤 **GovTech 2025** — Presenter, Durban (SITA National Conference)
-- 🧑‍🏫 **Hackathon Coach** — TVH, 2025
+An agricultural technology solution built with a seven-member, cross-institutional team.
 
-## 🎓 Education
-**Advanced Diploma in Computer Science** — Tshwane University of Technology *(in progress)*
+### Technical Support Logging System (Techtrackers)
 
----
+A support ticketing and SLA tracking system built during my internship at ICEP.
 
-## 📫 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/lunga-ntshingila-9854742a9/)
+- **Built with:** React, ASP.NET Core, SQL Server
+- **Highlights:** automated SLA assignment, role-based access and real-time issue tracking
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Core | TypeScript, Node.js and Express, React, PostgreSQL with Prisma |
+| Front end | React, Next.js, React Native, Vite, Material UI, Tailwind CSS, HTML, CSS |
+| Also working with | Java, C# and ASP.NET Core, Python |
+| Databases | PostgreSQL, SQL Server, MySQL, Supabase |
+| Cloud and tools | AWS, Netlify, Git, Postman, Swagger, VS Code |
+
+## Achievements
+
+- Winner, MICT SETA National Skills Challenge Hackathon (Farmora, AgriTech)
+- Presenter, GovTech 2025, Durban (SITA national conference)
+- Hackathon coach, TVH, 2025
+
+## Education
+
+- Advanced Diploma in Computer Science, Tshwane University of Technology (in progress)
+- Diploma in Computer Science, Tshwane University of Technology (2021 to 2024)
