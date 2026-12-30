@@ -64,7 +64,7 @@ A support ticketing and SLA tracking system built during my internship at ICEP.
 | Area | Tools |
 | --- | --- |
 | Core | TypeScript, Node.js and Express, React, PostgreSQL with Prisma |
-| Front end | React, Next.js, React Native, Vite, Material UI, Tailwind CSS, HTML, CSS |
+| Front end | React, Next.js, React Native, Vite, Material UI, Tailwind CSS, Bootstrap, HTML, CSS |
 | Also working with | Java, C# and ASP.NET Core, Python |
 | Databases | PostgreSQL, SQL Server, MySQL, Supabase |
 | Cloud and tools | AWS, Netlify, Git, Postman, Swagger, VS Code |
