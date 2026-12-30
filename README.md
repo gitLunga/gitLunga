@@ -1,7 +1,8 @@
 # Lunga Nhlakanipho Ntshingila
 
 **Junior Full-Stack Developer at Malcam ICT Solutions, Centurion, South Africa.**
-Sole developer of the [Osizweni Soccer Tournament (OST) web app](https://ost-lws.netlify.app).
+Sole developer of the [Osizweni Soccer Tournament (OST) web app](https://ost-lws.netlify.app), and
+the builder behind most of DOJCD Connect and the Indigent Register.
 
 **[Portfolio](https://lunga-ntshingila-portfolio.netlify.app)** &nbsp;|&nbsp;
 [LinkedIn](https://www.linkedin.com/in/lunga-ntshingila-9854742a9/) &nbsp;|&nbsp;
@@ -37,6 +38,18 @@ of commits across all three repositories, from first commit through to productio
 - **Built with:** Node.js, Express, React, React Native, PostgreSQL
 - **Highlights:** role-based access control, SLA monitoring, multi-stage approval workflows and a
   full audit trail
+- **Links:** [how it works](https://lunga-ntshingila-portfolio.netlify.app/project/dojcd-connect)
+
+### Indigent Register
+
+A municipal indigent support system built at Malcam ICT Solutions: households apply for help with
+municipal bills, and officials verify each case, apply the means test and sign it off. I wrote most
+of the code across the API and both web portals.
+
+- **Built with:** React, Vite, Node.js, Express, Prisma, PostgreSQL
+- **Highlights:** separate capture, verification and decision roles, an audit trail on every step and
+  privacy tools built around POPIA
+- **Links:** [how it works](https://lunga-ntshingila-portfolio.netlify.app/project/indigent-register)
 
 ### Malcam Commerce Platform (in progress)
 
