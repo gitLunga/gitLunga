@@ -92,6 +92,7 @@ A support ticketing and SLA tracking system built during my internship at ICEP.
 - Winner, MICT SETA National Skills Challenge Hackathon (Farmora, AgriTech)
 - Speaker and presenter, SITA GovTech 2025, Durban, with Broadcastly
 - Hackathon coach, TVH, 2025
+- ICEP Helping Hand Award, 2024
 
 ## Education
 
