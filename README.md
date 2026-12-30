@@ -51,6 +51,11 @@ of the code across the API and both web portals.
   privacy tools built around POPIA
 - **Links:** [how it works](https://lunga-ntshingila-portfolio.netlify.app/project/indigent-register)
 
+### Broadcastly
+
+A WhatsApp-powered municipal communication platform, developed in collaboration with Malcam
+Solution. I pitched it on stage and exhibited it at SITA GovTech 2025 in Durban.
+
 ### Malcam Commerce Platform (in progress)
 
 A multi-tenant SaaS e-commerce platform that lets a business onboard with its own storefront,
@@ -85,7 +90,7 @@ A support ticketing and SLA tracking system built during my internship at ICEP.
 ## Achievements
 
 - Winner, MICT SETA National Skills Challenge Hackathon (Farmora, AgriTech)
-- Pitched and exhibited Broadcastly at GovTech 2025, Durban (SITA national conference)
+- Speaker and presenter, SITA GovTech 2025, Durban, with Broadcastly
 - Hackathon coach, TVH, 2025
 
 ## Education
