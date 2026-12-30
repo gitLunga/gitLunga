@@ -85,7 +85,7 @@ A support ticketing and SLA tracking system built during my internship at ICEP.
 ## Achievements
 
 - Winner, MICT SETA National Skills Challenge Hackathon (Farmora, AgriTech)
-- Presenter, GovTech 2025, Durban (SITA national conference)
+- Pitched and exhibited Broadcastly at GovTech 2025, Durban (SITA national conference)
 - Hackathon coach, TVH, 2025
 
 ## Education
